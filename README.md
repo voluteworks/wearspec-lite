@@ -28,9 +28,9 @@ WearSpec Lite is a standalone Vehicle Lua extension built from scratch. It requi
 3. Launch the game and drive any vehicle.
 4. To switch notifications to Russian, run `extensions.auto_wearspec_lite.setLanguage("ru")` in the Vehicle Lua console (`~`).
 
-## WearSpec Pro
-Looking for persistent odometer and wear saving per vehicle, the Mystery Used Car generator, per-wheel brake customization, electrical failures, and a live OBD-II fault scanner?
-Get WearSpec Pro on Boosty: https://boosty.to/voluteworks
+## WearSpec Pro & Community
+An expanded **WearSpec Pro** edition — adding persistent per-vehicle mileage and wear saving (JSON), a Mystery Used Car generator, per-wheel brake customization, electrical failures, and a live OBD-II fault scanner — is **coming soon**.
+- Join the VoluteWorks Discord for release updates, previews, and support: https://discord.gg/Qcx7RrPN8Z
 
 ## Legal Notice / Правовая информация
 Copyright (c) 2026 VoluteWorks. All Rights Reserved. See [LICENSE](LICENSE) for full terms.
