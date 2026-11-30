@@ -22,11 +22,14 @@ WearSpec Lite is a standalone Vehicle Lua extension built from scratch. It requi
 - **Стартер, сцепление и вакуумник:** тепловая защита стартера, перегрев сцепления на МКПП и расход запаса вакуума при заглушенном двигателе.
 - **Автоопределение типа авто:** корректно отличает АКПП от МКПП, турбомоторы и электромобили.
 
-## Installation / Установка
-1. Download `wearspec_lite.zip` from [Releases](../../releases) or the official BeamNG.drive Repository.
-2. Copy the archive into your BeamNG.drive user folder under `mods/`.
-3. Launch the game and drive any vehicle.
-4. To switch notifications to Russian, run `extensions.auto_wearspec_lite.setLanguage("ru")` in the Vehicle Lua console (`~`).
+## Download & Installation
+
+**Official BeamNG.drive Repository (recommended):**
+Subscribe directly in-game via the Repository (search for `WearSpec Lite`) or grab it here:
+[WearSpec Lite on BeamNG.com](https://www.beamng.com/resources/wearspec-lite.40540/)
+
+**Manual installation (GitHub Releases):**
+Download the latest `.zip` archive from the Releases tab and drop it into your BeamNG `mods` folder without unpacking.
 
 ## WearSpec Pro & Community
 An expanded **WearSpec Pro** edition — adding persistent per-vehicle mileage and wear saving (JSON), a Mystery Used Car generator, per-wheel brake customization, electrical failures, and a live OBD-II fault scanner — is **coming soon**.
